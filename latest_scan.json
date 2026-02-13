@@ -1,0 +1,288 @@
+{
+  "generated_at": "2026-02-13T15:35:47.045918",
+  "period_days": 14,
+  "narratives": [
+    {
+      "name": "Ai Agents",
+      "summary": "AI agents are emerging as a significant trend, with autonomous systems being built on Solana for trading, data analysis, and on-chain interactions.",
+      "category": "ai",
+      "trend": "emerging",
+      "confidence": 1.0,
+      "signals": [
+        {
+          "source": "onchain",
+          "category": "RWA",
+          "metric": "tvl_growth_7d",
+          "value": 756135161.9197009,
+          "change_pct": 25.52599319645455,
+          "timestamp": "2026-02-13T15:35:47.041528",
+          "details": {
+            "protocol": "Superstate USTB",
+            "chains": [
+              "Ethereum",
+              "Solana",
+              "Plume Mainnet"
+            ]
+          }
+        },
+        {
+          "source": "onchain",
+          "category": "Basis Trading",
+          "metric": "tvl_growth_7d",
+          "value": 18710229.981038023,
+          "change_pct": 44.938781352398195,
+          "timestamp": "2026-02-13T15:35:47.041556",
+          "details": {
+            "protocol": "JupUSD",
+            "chains": [
+              "Solana"
+            ]
+          }
+        },
+        {
+          "source": "github",
+          "category": "ai",
+          "metric": "topic_frequency",
+          "value": 16,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.042043",
+          "details": {
+            "topic": "blockchain"
+          }
+        },
+        {
+          "source": "github",
+          "category": "development",
+          "metric": "repo_stars",
+          "value": 5202,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.042330",
+          "details": {
+            "repo": "Drakkar-Software/OctoBot",
+            "description": "Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies on Binance,",
+            "url": "https://github.com/Drakkar-Software/OctoBot"
+          }
+        },
+        {
+          "source": "github",
+          "category": "development",
+          "metric": "repo_stars",
+          "value": 4177,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.042346",
+          "details": {
+            "repo": "solana-program-library",
+            "description": "A collection of Solana programs maintained by Solana Labs",
+            "url": "https://github.com/solana-labs/solana-program-library"
+          }
+        }
+      ],
+      "build_ideas": [
+        {
+          "title": "On-chain AI Agent Framework",
+          "description": "SDK for building autonomous agents that interact with Solana programs",
+          "difficulty": "high",
+          "potential": "high"
+        },
+        {
+          "title": "Agent Wallet Management",
+          "description": "Secure key management system for autonomous agents with spending limits",
+          "difficulty": "medium",
+          "potential": "high"
+        },
+        {
+          "title": "Agent-to-Agent Marketplace",
+          "description": "Protocol for agents to hire other agents for specialized tasks",
+          "difficulty": "high",
+          "potential": "high"
+        },
+        {
+          "title": "Agent Performance Analytics",
+          "description": "Track and compare agent performance metrics, ROI, and success rates",
+          "difficulty": "medium",
+          "potential": "medium"
+        },
+        {
+          "title": "Agent Verification System",
+          "description": "On-chain attestations for agent capabilities and trustworthiness",
+          "difficulty": "medium",
+          "potential": "high"
+        }
+      ],
+      "detected_at": "2026-02-13T15:35:47.045712"
+    },
+    {
+      "name": "Memecoins",
+      "summary": "Memecoin activity remains high on Solana, driven by token launch platforms and community-driven speculation.",
+      "category": "meme",
+      "trend": "declining",
+      "confidence": 1.0,
+      "signals": [
+        {
+          "source": "onchain",
+          "category": "Liquid Staking",
+          "metric": "protocol_count",
+          "value": 22,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.041605",
+          "details": {
+            "category": "Liquid Staking",
+            "total_tvl": 5864962026.548258
+          }
+        },
+        {
+          "source": "onchain",
+          "category": "Dexs",
+          "metric": "protocol_count",
+          "value": 11,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.041613",
+          "details": {
+            "category": "Dexs",
+            "total_tvl": 2020071505.0950046
+          }
+        },
+        {
+          "source": "onchain",
+          "category": "RWA",
+          "metric": "protocol_count",
+          "value": 9,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.041619",
+          "details": {
+            "category": "RWA",
+            "total_tvl": 2249182570.982747
+          }
+        },
+        {
+          "source": "onchain",
+          "category": "Lending",
+          "metric": "protocol_count",
+          "value": 8,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.041624",
+          "details": {
+            "category": "Lending",
+            "total_tvl": 5248727810.811144
+          }
+        },
+        {
+          "source": "onchain",
+          "category": "Derivatives",
+          "metric": "protocol_count",
+          "value": 5,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.041629",
+          "details": {
+            "category": "Derivatives",
+            "total_tvl": 1256632949.456737
+          }
+        }
+      ],
+      "build_ideas": [
+        {
+          "title": "Memecoin Index Fund",
+          "description": "Diversified basket of top memecoins with automatic rebalancing",
+          "difficulty": "medium",
+          "potential": "high"
+        },
+        {
+          "title": "Social Sentiment Tracker",
+          "description": "Real-time memecoin sentiment analysis from social platforms",
+          "difficulty": "medium",
+          "potential": "medium"
+        },
+        {
+          "title": "Fair Launch Detector",
+          "description": "Identify and alert on new token launches meeting fairness criteria",
+          "difficulty": "low",
+          "potential": "medium"
+        },
+        {
+          "title": "Memecoin DAO Tools",
+          "description": "Governance and treasury management for memecoin communities",
+          "difficulty": "medium",
+          "potential": "medium"
+        },
+        {
+          "title": "Anti-Rug Analyzer",
+          "description": "Automated security checks for new token contracts before buying",
+          "difficulty": "high",
+          "potential": "high"
+        }
+      ],
+      "detected_at": "2026-02-13T15:35:47.045816"
+    },
+    {
+      "name": "Real World Assets",
+      "summary": "Real World Asset tokenization is growing, bringing traditional finance assets on-chain.",
+      "category": "rwa",
+      "trend": "emerging",
+      "confidence": 0.4,
+      "signals": [
+        {
+          "source": "onchain",
+          "category": "RWA",
+          "metric": "tvl_growth_7d",
+          "value": 756135161.9197009,
+          "change_pct": 25.52599319645455,
+          "timestamp": "2026-02-13T15:35:47.041528",
+          "details": {
+            "protocol": "Superstate USTB",
+            "chains": [
+              "Ethereum",
+              "Solana",
+              "Plume Mainnet"
+            ]
+          }
+        },
+        {
+          "source": "onchain",
+          "category": "RWA",
+          "metric": "protocol_count",
+          "value": 9,
+          "change_pct": 0,
+          "timestamp": "2026-02-13T15:35:47.041619",
+          "details": {
+            "category": "RWA",
+            "total_tvl": 2249182570.982747
+          }
+        }
+      ],
+      "build_ideas": [
+        {
+          "title": "RWA Portfolio Tracker",
+          "description": "Dashboard for tracking tokenized real-world assets",
+          "difficulty": "low",
+          "potential": "medium"
+        },
+        {
+          "title": "Real Estate Tokenization",
+          "description": "Platform for fractional real estate ownership",
+          "difficulty": "high",
+          "potential": "high"
+        },
+        {
+          "title": "Trade Finance Protocol",
+          "description": "On-chain trade financing for import/export businesses",
+          "difficulty": "high",
+          "potential": "high"
+        },
+        {
+          "title": "RWA Lending Pool",
+          "description": "Lending pools backed by tokenized real-world collateral",
+          "difficulty": "high",
+          "potential": "high"
+        },
+        {
+          "title": "Asset Verification Oracle",
+          "description": "Oracle for verifying real-world asset backing on-chain",
+          "difficulty": "high",
+          "potential": "high"
+        }
+      ],
+      "detected_at": "2026-02-13T15:35:47.045897"
+    }
+  ],
+  "total_signals": 22
+}
